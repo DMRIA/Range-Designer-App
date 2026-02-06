@@ -1,0 +1,98 @@
+z_number,title,category,required_tags,xref_path,xref_method,applicability_notes,source_doc,version
+Z511.0,Integrated Baffle Closure Panels,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z511.1,Modular Fixed Baffle Wood Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z511.2,Modular Tactical Baffle Wood Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z511.3,Integrated Fixed Baffle,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z511.4,Modular Light Baffle,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z511.5,Modular Fixed Baffle Z Purlin,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z511.6,Modular Tactical Baffle Z Purlin,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z511.7,Integrated Tactical Baffle,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z511.8,Widespan Baffle Closure Panels,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z511.9,Baffle Closure Panels,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z512.2,8' Widespan Baffle Z Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z512.3,16' Widespan Baffle Wood Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z512.3,16.5' Widespan Baffle Z Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z512.4,16' Widespan Baffle Z Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z512.5,16.5' Widespan Baffle Wood Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z512.6,16.5' Widespan Cable Z Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z512.7,Widespan Cable Tactical Wood Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z512.8,Widespan Cable Tactical Z Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z512.9,Widespan Cable Fixed Z Furring,Baffles,baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z519.1,Typ Wall Baffle,Wall Baffles,wall_baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z519.2,Pepp Furred Wall Baffle,Wall Baffles,wall_baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z519.3,Rubber Furred Wall Baffle,Wall Baffles,wall_baffles,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z519.5,Wall Deflector,Deflectors,deflectors,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z519.6,Bent Wall Deflector in Notch,Deflectors,deflectors,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z521.1,TCT Vortex 4o4 Cables,Total Containment Trap,total_containment_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z521.2,TCT Vortex 4o4 Boom,Total Containment Trap,total_containment_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z521.3,TCT Vortex 3o5 Cables,Total Containment Trap,total_containment_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z522.1,TCT Vortex 4o4 Cables Smooth,Total Containment Trap,total_containment_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z522.3,TCT Vortex 3o5 Cables Smooth,Total Containment Trap,total_containment_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z524.1,TCT 4D 4o4 Cables,Total Containment Trap,total_containment_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z525.2,RBT 6' Wall,Rubber Berm Trap,rubber_berm_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z525.3,RBT 8' Wall,Rubber Berm Trap,rubber_berm_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z525.4,RBT 10' Wall,Rubber Berm Trap,rubber_berm_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z526.2,RBT 6' NoWall,Rubber Berm Trap,rubber_berm_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z526.3,RBT 8' NoWall,Rubber Berm Trap,rubber_berm_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z526.4,RBT 10' NoWall,Rubber Berm Trap,rubber_berm_trap,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z531.1,S-Ret,Electrical Target Retrievers,electrical_target_retrievers,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z531.2,PILOT RETRIEVER,Electrical Target Retrievers,electrical_target_retrievers,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z531.3,GENESIS RETRIEVER,Electrical Target Retrievers,electrical_target_retrievers,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z532.1,D-Taps Inverted,Pneumatic Target,pneumatic_target,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z532.5,Power 90 Inverted,Pneumatic Target,pneumatic_target,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z532.9,Fixed Lateral (Inverted),Electrical Moving Target Systems,electrical_moving_target_systems,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z533.1,Dual Running Man Inverted,Electrical Moving Target Systems,electrical_moving_target_systems,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z533.2,Runner 120,Electrical Moving Target Systems,electrical_moving_target_systems,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z533.3,TrackRunner,Electrical Moving Target Systems,electrical_moving_target_systems,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z533.8,DRM Pro Ground Mount,Electrical Moving Target Systems,electrical_moving_target_systems,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z533.9,DRM Pro Inverted,Electrical Moving Target Systems,electrical_moving_target_systems,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z535.1,D-Taps Ground Mount,Pneumatic Target,pneumatic_target,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z535.2,D-Taps Kneewall,Pneumatic Target,pneumatic_target,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z535.3,Deluxe 90 Ground Mount,Pneumatic Target,pneumatic_target,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z535.4,Universal 90,Pneumatic Target,pneumatic_target,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z535.5,Power 90 Ground Mount,Pneumatic Target,pneumatic_target,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z535.9,Fixed Turning Target Stand (Fixed Lateral Ground Mount),Electrical Moving Target Systems,electrical_moving_target_systems,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z559.1,Steel Kneewall,Other,other,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z581.1,SCS 3X5 TRAP,Other,other,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z581.2,SCS 4X4 TRAP,Other,other,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z581.3,SCS 20 DEG 4X4 Trap Rear Exit,Other,other,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z581.4,SCS 3X5 TRAP SIDE EXIT,Other,other,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z581.5,SCS 4X4 TRAP SIDE EXIT,Other,other,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z586.1,Defender Stall Lights,Stalls,stalls,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z586.2,Defender Stall no Lights,Stalls,stalls,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z586.3,Defender Stall Universal Top,Stalls,stalls,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z586.4,Guardsman Stall,Stalls,stalls,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z586.5,Sentry Stall,Stalls,stalls,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z586.6,Sentry Deluxe Stall,Stalls,stalls,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z587.1,wall pepp glue,Wall Acoustics,wall_acoustics,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z587.2,Wall Pepp Wood Furring,Wall Acoustics,wall_acoustics,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z587.3,wall pepp z furring,Wall Acoustics,wall_acoustics,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z587.4,Wall Rubber Glue,Wall Acoustics,wall_acoustics,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z587.5,wall rubber wood furring,Wall Acoustics,wall_acoustics,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z587.6,wall rubber z furring,Wall Acoustics,wall_acoustics,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z587.7,8' Wood Wool Z Furring,Wall Acoustics,wall_acoustics,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z587.8,10' Wood Wool Z Furring,Wall Acoustics,wall_acoustics,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z587.9,12' Wood Wool Z Furring,Wall Acoustics,wall_acoustics,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z591.1,Camfil DCU GS001,Dust Collection Unit,dust_collection_unit,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z591.12,Camfil DCU GS012,Dust Collection Unit,dust_collection_unit,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z591.12,Camfil DCU GS012_COMPACT,Dust Collection Unit,dust_collection_unit,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z591.2,Camfil DCU GS002,Dust Collection Unit,dust_collection_unit,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z591.2,ZS91.1010 All Imperial DCU'S IMPROVED,Dust Collection Unit,dust_collection_unit,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z591.2,ZS91.1010 All Imperial DCU'S,Dust Collection Unit,dust_collection_unit,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z591.4,Camfil DCU GS004,Dust Collection Unit,dust_collection_unit,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z591.6,Camfil DCU GS006,Dust Collection Unit,dust_collection_unit,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z591.8,Camfil DCU GS008,Dust Collection Unit,dust_collection_unit,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z731.1,SRET,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z731.2,PILOT,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z731.3,GENESIS,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z732.9,FIXED LATERAL,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z733.9,DUAL RUNNING MAN PRO (DRM),Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z735.9,FIXED LATERAL - OUTDOORS,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z742.1,DTAP INDOOR,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z742.5,POWER 90 INDOOR,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z742.6,BOBBER,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z742.7,BOBBER EXTREME,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z745.1,DTAP OUTDOOR,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z745.3,DELUXE 90,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z745.4,UNIVERSAL 90,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1
+Z745.5,POWER 90 OUTDOOR,Electrical,electrical,PATH_TBD,XREF_MODEL,,Detail Pages.docx,0.1

@@ -1,0 +1,14 @@
+sheet_id,sheet_title,milestone_required,requires_tags,standards_mode,notes
+Z001,Index Page,SALES|40|90|100,,BOTH,Always include.
+Z101,Range Plan,SALES|40|90|100,,BOTH,Base page (shown across most/all configurations per Drawing Index).
+Z102,Baffle Hanging Points,SALES|40|90|100,baffles|rubber_berm|steel_trap_tct|wall_baffles|wall_acoustics|retrievers_fttp_drm|dcu,BOTH,
+Z103,Reflected Ceiling Plan,SALES|40|90|100,baffles|rubber_berm|steel_trap_tct|wall_baffles|wall_acoustics|retrievers_fttp_drm|dcu,BOTH,
+Z104,Trap Layout,SALES|40|90|100,rubber_berm|steel_trap_tct|wall_baffles|wall_acoustics|dcu,BOTH,
+Z301,Range Section,SALES|40|90|100,,BOTH,Base page (shown across most/all configurations per Drawing Index).
+Z302,Install,100,baffles|rubber_berm|steel_trap_tct|wall_baffles|wall_acoustics|pneumatic|retrievers_fttp_drm|dcu,BOTH,
+Z500–Z699,Detail Pages,40|90|100,,BOTH,Base page (shown across most/all configurations per Drawing Index).
+Z700,General Electrical Notes,90|100,pneumatic|retrievers_fttp_drm|dcu,BOTH,
+Z701,Electrical Plan,90|100,pneumatic|retrievers_fttp_drm|dcu,BOTH,
+Z702,Electrical Section,90|100,pneumatic|retrievers_fttp_drm|dcu,BOTH,
+Z705–Z709,Electrical Details,90|100,pneumatic|retrievers_fttp_drm|dcu,BOTH,
+Z730s–Z799,Electrical Schematic,90|100,pneumatic|retrievers_fttp_drm|dcu,BOTH,

@@ -1,0 +1,25 @@
+{
+  "project": {
+    "name": "SAMPLE",
+    "milestone": "90",
+    "standards_mode": "COMMERCIAL"
+  },
+  "bays": [
+    {
+      "id": "Bay 1",
+      "lanes": 3,
+      "lane_width_ft": 5,
+      "range_width_ft": 15,
+      "shooting_distance_ft": 75,
+      "total_length_ft": 101,
+      "clear_height_ft": 12,
+      "products": {
+        "baffles": "fixed",
+        "trap": "tct",
+        "electrical": true,
+        "pneumatic": false,
+        "dcu": false
+      }
+    }
+  ]
+}
